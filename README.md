@@ -4,10 +4,12 @@ An embedded weather station written in **C on an STM32 NUCLEO-C031C6**. It measu
 
 Tutored project, 2nd year Mechatronics Engineering, **ENICarthage** (2025–2026). Configured with **STM32CubeMX**, coded in **STM32CubeIDE** and **simulated on Wokwi**.
 
-▶️ **Try the simulation:** [wokwi.com/projects/463023528000210945](https://wokwi.com/projects/463023528000210945)
 
-![Wokwi simulation](docs/wokwi_simulation.png)
-<!-- TODO: add a screenshot of the Wokwi simulation (docs/wokwi_simulation.png) -->
+## 🎥 Demo video
+
+https://github.com/user-attachments/assets/3ede975b-1719-457e-b275-52378abc9432
+
+*Demo recorded on the Arduino Uno version of the Wokwi simulation; the firmware in this repo targets the STM32 NUCLEO-C031C6.*
 
 ## How it works
 

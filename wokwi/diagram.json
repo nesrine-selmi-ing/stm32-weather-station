@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "author": "NESRINE SELMI - Ajusté",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-st-nucleo-c031c6", "id": "nucleo", "top": 0.83, "left": -0.98, "attrs": {} },
+    {
+      "type": "board-bmp180",
+      "id": "bmp1",
+      "top": 150,
+      "left": -180,
+      "attrs": { "temperature": "60.4", "pressure": "61500" }
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": -252.8,
+      "left": -52,
+      "attrs": { "pins": "i2c" }
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr1",
+      "top": 281.6,
+      "left": -181.6,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 284.6,
+      "left": 249.6,
+      "attrs": { "color": "blue", "label": "PC13" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 0,
+      "left": 300,
+      "attrs": { "color": "red", "label": "PA6" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -132,
+      "left": 261,
+      "attrs": { "volume": "0.1", "label": "PA10" }
+    }
+  ],
+  "connections": [
+    [ "$serialMonitor:TX", "nucleo:PA3", "", [] ],
+    [ "$serialMonitor:RX", "nucleo:PA2", "", [] ],
+    [ "lcd1:SCL", "nucleo:PB8", "green", [ "v0" ] ],
+    [ "lcd1:SDA", "nucleo:PB9", "yellow", [ "v0" ] ],
+    [ "lcd1:GND", "nucleo:GND.1", "black", [ "v0" ] ],
+    [ "lcd1:VCC", "nucleo:5V.1", "red", [ "v0" ] ],
+    [ "bmp1:SCL", "nucleo:PB8", "yellow", [ "h0" ] ],
+    [ "bmp1:SDA", "nucleo:PB9", "white", [ "h0" ] ],
+    [ "bmp1:GND", "nucleo:GND.4", "black", [ "h0" ] ],
+    [ "bmp1:3.3V", "nucleo:3V3.1", "blue", [ "h0" ] ],
+    [ "ldr1:VCC", "nucleo:5V.1", "red", [ "h0" ] ],
+    [ "ldr1:GND", "nucleo:GND.1", "black", [ "h0" ] ],
+    [ "ldr1:AO", "nucleo:PA0", "white", [ "h0" ] ],
+    [ "bz1:1", "nucleo:PA10", "blue", [ "v0" ] ],
+    [ "bz1:2", "nucleo:GND.1", "yellow", [ "v0" ] ],
+    [ "led1:C", "nucleo:GND.2", "black", [ "v0" ] ],
+    [ "led1:A", "nucleo:PA6", "violet", [ "v0" ] ],
+    [ "btn1:2.r", "nucleo:GND.2", "green", [ "h0" ] ],
+    [ "btn1:1.r", "nucleo:PC13", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
